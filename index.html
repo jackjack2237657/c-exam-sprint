@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="C 语言期末冲刺站：零基础速成课、老师题库专项练习、错题本与全真模考。"
+    />
+    <meta name="theme-color" content="#17212b" />
+    <title>C 冲刺舱 · 期末备考</title>
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header" id="site-header"></header>
+      <main id="view" class="view" tabindex="-1"></main>
+      <footer class="site-footer">
+        <span>C 冲刺舱</span>
+        <span>基于老师题库、上次真题与考试大纲整理</span>
+      </footer>
+    </div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+    <div id="modal-root"></div>
+    <noscript>
+      <div style="padding: 32px; text-align: center">
+        本站需要启用 JavaScript 才能进行刷题、计时考试和保存学习进度。
+      </div>
+    </noscript>
+    <script src="data/questions.js"></script>
+    <script src="data/content.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
